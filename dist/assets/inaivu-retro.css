@@ -553,3 +553,19 @@ footer {
 @media (min-width: 761px) and (max-width: 1060px) {
   .product-grid-more .product-card-compact { grid-column:auto; }
 }
+
+/* Tamil tools: free cultural tools, below the products grid. */
+.tamil-tools { position:relative; margin-top:3.5rem; scroll-margin-top:96px; }
+.tamil-tools-heading { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.4rem 2rem; margin-bottom:1.25rem; }
+.tamil-tools-heading h3 { margin:0; font-size:clamp(1.5rem,3vw,2.1rem); line-height:1.3; letter-spacing:-.02em; }
+.tamil-tools-heading p { margin:0; color:var(--inaivu-muted); }
+.tamil-tools [lang="ta"] { font-family:"Noto Sans Tamil","Latha","Tamil MN",sans-serif; letter-spacing:0; }
+.tamil-tool { min-height:0; flex-direction:row; align-items:center; justify-content:flex-start; gap:clamp(1.5rem,4vw,3.5rem); }
+.tamil-tool-art { flex:none; width:clamp(150px,20vw,220px); height:auto; border-radius:1.25rem; }
+.tamil-tool-body { display:grid; gap:1.4rem; min-width:0; }
+.tamil-tool .product-copy h3 [lang="ta"] { font-size:.6em; }
+.tamil-tool .product-copy > p:last-child { max-width:640px; }
+@media (max-width: 600px) {
+  .tamil-tool { flex-direction:column; align-items:flex-start; }
+  .tamil-tool .product-link { width:auto; }
+}
